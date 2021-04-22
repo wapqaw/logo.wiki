@@ -1,0 +1,3 @@
+[Metrolagu](https://metrolagu.wapqaw.com/) - Gudang lagu mp3 terbaru, download lagu mp3 terbaik gratis, dengarkan lagu mp3 secara online, top download lagu Indonesia. download lagu mp3 gratis, download lagu mp3 terbaru 2021, Stafa Band Tangga Lagu - Download lagu terbaru 2021 Indonesia planetlagu. Gratis Lagu Barat Dangdut Koplo Full Album Terlengkap wapka mobi, download lagu barat hits terbaru. 
+
+bookmark : [https://metrolagu.wapqaw.com/](https://metrolagu.wapqaw.com/)
